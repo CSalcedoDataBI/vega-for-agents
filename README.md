@@ -119,6 +119,8 @@ removes or renames a key or changes a type.
   lives apart, in a private sibling.
 - A tutorial on how to build charts. This is a reference an agent consults, not a course.
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/vega-for-agents/issues/new/choose). Spanish is welcome too.
+
 ## License
 
 [MIT](LICENSE).
